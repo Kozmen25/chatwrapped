@@ -24,52 +24,54 @@ export const BRAND_CONFIG = {
   year: 2026,
   // Add any valid unlock codes you issue on Gumroad / LemonSqueezy / Shopier receipts
   validUnlockCodes: ['CW2026PRO', 'WRAPPED2026', 'VIP2026', 'LAUNCH2026'],
-  // Set to false in production once you connect your live payment link
-  enableOwnerPreviewUnlock: true,
+  // Owner test bypass disabled in production — buyers unlock via Shopier delivery code CW2026PRO
+  enableOwnerPreviewUnlock: false,
 };
+
+const LIVE_SHOPIER_URL = 'https://www.shopier.com/SelfmanTrend/54248921';
 
 export const REGIONAL_PRICING: Record<LanguageCode, RegionalPrice> = {
   en: {
     display: '$3.99',
     originalDisplay: '$9.99',
     currency: 'USD',
-    checkoutUrl: 'https://your-store.lemonsqueezy.com/buy/chatwrapped-2026',
+    checkoutUrl: LIVE_SHOPIER_URL,
   },
   tr: {
     display: '₺99',
     originalDisplay: '₺249',
     currency: 'TRY',
-    checkoutUrl: 'https://www.shopier.com/chatwrapped2026',
+    checkoutUrl: LIVE_SHOPIER_URL,
   },
   es: {
     display: '$3.99',
     originalDisplay: '$9.99',
     currency: 'USD',
-    checkoutUrl: 'https://your-store.lemonsqueezy.com/buy/chatwrapped-2026',
+    checkoutUrl: LIVE_SHOPIER_URL,
   },
   pt: {
     display: 'R$ 19,90',
     originalDisplay: 'R$ 49,90',
     currency: 'BRL',
-    checkoutUrl: 'https://your-store.lemonsqueezy.com/buy/chatwrapped-2026',
+    checkoutUrl: LIVE_SHOPIER_URL,
   },
   de: {
     display: '€3.99',
     originalDisplay: '€9.99',
     currency: 'EUR',
-    checkoutUrl: 'https://your-store.lemonsqueezy.com/buy/chatwrapped-2026',
+    checkoutUrl: LIVE_SHOPIER_URL,
   },
   fr: {
     display: '€3.99',
     originalDisplay: '€9.99',
     currency: 'EUR',
-    checkoutUrl: 'https://your-store.lemonsqueezy.com/buy/chatwrapped-2026',
+    checkoutUrl: LIVE_SHOPIER_URL,
   },
   ar: {
     display: '$3.99',
     originalDisplay: '$9.99',
     currency: 'USD',
-    checkoutUrl: 'https://your-store.lemonsqueezy.com/buy/chatwrapped-2026',
+    checkoutUrl: LIVE_SHOPIER_URL,
   },
 };
 
